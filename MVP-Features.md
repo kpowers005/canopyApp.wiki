@@ -40,7 +40,7 @@ Canopy is a clone of the website AirBnB, it will focus on the booking of treehou
 
 ## 6. Bonus Features
 
-* A search feature that will allow users to look type in a place to show where the treehouse is on the map and any stays available near them.
+* A search feature that will allow users to type in a location to show where the treehouse is on the map and any stays available near them.
 * Wishlists that will allow users to create custom lists for places they might like to visit in the future.
 * A donations page that will allow anyone to donate to forest conservation.
 * user profile page that will show user specific information.
