@@ -11,17 +11,12 @@ Routes that return an HTML page that the user can interact with
 
 ## [MVP Features]
 
-List of features needed for the minimum viable product, MVP
+List of features needed to make the app run.
 
-## [User Stories and Acceptance Criteria]
-
-List of user stories for each feature and their respective acceptance criteria
 
 [AirBnb]: https://www.airbnb.com/
 
 [MVP Features]: ./MVP-Features
-
-[User Stories and Acceptance Criteria]: ./user-stories
 
 [Database Schema]: ./Schema
 
