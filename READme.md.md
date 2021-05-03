@@ -2,7 +2,6 @@ Welcome to Canopy!
 
 Canopy is a clone of Airbnb, where users can signup or login and book reservations at any one of the many treehouses that we host.
 
-### **Live Link: [GoodGamesGG](https://goodgamesgg.herokuapp.com/)**
 
 ## Starting Development
 - Check out my [Wiki](https://github.com/kpowers005/canopyApp/wiki) Documentation for more details on features and documentation!
