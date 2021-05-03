@@ -18,7 +18,7 @@ List of features needed to make the app run.
 
 [MVP Features]: ./MVP-Features
 
-[Database Schema]: ./Schema
+[Schema]: ./Schema
 
 [Frontend Routes]: ./frontend-routes
 
